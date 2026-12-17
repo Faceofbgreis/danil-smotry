@@ -1,0 +1,13 @@
+body {
+    background-color: #181825;
+    color: #cdd6f4;
+    front-family: Arial, sans-serif;
+    padding: 50px;
+}
+h1 {
+    color: #89b4fa
+    front-size: 40px;
+}
+p {
+    front-size: 20px;
+}
